@@ -28,6 +28,7 @@ Whop runs the checkout and takes the payment, under its own privacy policy. It s
 ### When you fill in a form, book a call or email me
 
 - The intake on the Mariposa page asks for your name, your business and its website, and how the business works: its tools, its problems, and what you’d like handled. Anthropic’s Claude reads your answers to write the prognosis you see, and your answers and the prognosis go to my inbox through Sendbyte. If you leave your email afterwards, it goes to my inbox too, and I use it to reply. I keep a count of prognoses per visitor per day, against a scrambled form of your IP address, to stop abuse.
+- The ICP finder at /icp asks for your name, your business or brand and its website, and about your work: what you sell, what you’re best at, your clients, your prices and where you’re based. Claude reads your answers to write the read you see, and your answers and the read go to my inbox through Sendbyte. It keeps the same kind of daily count, against a scrambled form of your IP address. If you ask for a copy by email, I send the read to the address you give, through Sendbyte. Only if you also tick the box for my notes do your name and email go on my ICP finder mailing list on Sendbyte, which you can leave from any email I send.
 - Calls are booked through Calendly, which passes me your name, email and whatever you write in the booking.
 - If you email me, the conversation stays in my Gmail.
 
@@ -52,7 +53,7 @@ The basis is my legitimate interest in offering relevant work to businesses, wei
 
 I use AI assistants, currently Anthropic’s Claude, to help research, write and send some of this work, including finding business contacts and drafting emails. They process the data above to do that work for me.
 
-The intake’s prognosis is written by Claude through Anthropic’s API. Anthropic deletes the answers and the prognosis within 30 days, unless its safety systems flag them, and doesn’t train its models on them.
+The intake’s prognosis and the ICP finder’s read are written by Claude through Anthropic’s API. Anthropic deletes the answers and what it wrote within 30 days, unless its safety systems flag them, and doesn’t train its models on them.
 
 ### What I don’t do
 
@@ -65,11 +66,11 @@ I don’t sell personal data, I don’t run ads, and I don’t share your data w
 | Netlify | Hosting this site |
 | PostHog | Site analytics |
 | Whop | Checkout, payments and access to what you bought |
-| Sendbyte | The email list, delivery emails and the intake |
+| Sendbyte | The email list, delivery emails, the intake and the ICP finder |
 | Google (Gmail) | My inbox |
 | Calendly | Booking calls |
 | Apollo, Firecrawl | Finding public business contact details and job ads |
-| Anthropic | AI assistant, and writing the intake’s prognosis |
+| Anthropic | AI assistant, and writing the intake’s prognosis and the ICP finder’s read |
 
 ## Data leaving your country
 

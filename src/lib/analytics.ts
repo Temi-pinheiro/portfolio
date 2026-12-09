@@ -10,12 +10,26 @@ export type AnalyticsEvent =
   | 'prognosis_shown'
   | 'prognosis_failed'
   | 'intake_email_left'
+  | 'icp_opened'
+  | 'icp_submitted'
+  | 'icp_shown'
+  | 'icp_failed'
+  | 'icp_copied'
+  | 'icp_step'
+  | 'icp_emailed'
+  | 'icp_list_joined'
+  | 'icp_mariposa_clicked'
+  | 'icp_quiet_edge_clicked'
   | 'call_booked'
   | 'guide_checkout_opened'
   | 'guide_purchased'
   | 'chapter_one_downloaded'
   | 'list_joined';
 
-export const track = (event: AnalyticsEvent) => {
-  if (posthog.__loaded) posthog.capture(event);
+// Properties are for counts and positions only (which screen, which band),
+// never anything a person typed.
+type Properties = Record<string, string | number | boolean>;
+
+export const track = (event: AnalyticsEvent, properties?: Properties) => {
+  if (posthog.__loaded) posthog.capture(event, properties);
 };

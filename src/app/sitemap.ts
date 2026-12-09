@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...caseEntries,
     { url: `${SITE_URL}/about`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${SITE_URL}/quiet-edge`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/icp`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/projects`, changeFrequency: 'monthly', priority: 0.8 },
     ...(articles.length
       ? [
