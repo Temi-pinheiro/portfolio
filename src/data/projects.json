@@ -1,6 +1,14 @@
 {
   "projects": [
     {
+      "title": "Kommunne Tech",
+      "meta": "Web · live",
+      "details": "The website for Kommunne Tech, the product design and engineering team I co-founded. One page with our work, our disciplines and an enquiry form that emails us straight away.",
+      "stack": ["Next.js", "Tailwind CSS", "Motion", "Lenis", "Resend"],
+      "projectLink": "https://tech.kommunne.com",
+      "imageUrl": "/projects/kommunne-tech.jpg"
+    },
+    {
       "title": "Holo’d",
       "meta": "Web · live",
       "details": "A card-collecting game in the browser. A pack a day, foil that moves when you tilt, and a binder for everything you pull. The cards are my 2020 posters.",
