@@ -28,6 +28,7 @@ A Whop cuida do checkout e do pagamento, sob a política de privacidade dela. El
 ### Quando você preenche um formulário, marca uma conversa ou me escreve
 
 - O questionário da página Mariposa pede seu nome, sua empresa e o site dela, e como a empresa funciona: as ferramentas, os problemas e o que você gostaria de delegar. O Claude, da Anthropic, lê suas respostas para escrever o diagnóstico que você vê, e as respostas e o diagnóstico vão para a minha caixa de entrada pela Sendbyte. Se você deixar seu e-mail depois, ele também vai para a minha caixa de entrada, e eu o uso para responder. Guardo uma contagem de diagnósticos por visitante por dia, ligada a uma forma embaralhada do seu endereço IP, para evitar abusos.
+- O ICP finder, em /icp, pede seu nome, sua empresa ou marca e o site dela, e fala do seu trabalho: o que você vende, no que você é melhor, seus clientes, seus preços e onde você mora. O Claude lê suas respostas para escrever a análise que você vê, e as respostas e a análise vão para a minha caixa de entrada pela Sendbyte. Ele guarda o mesmo tipo de contagem diária, ligada a uma forma embaralhada do seu endereço IP. Se você pedir uma cópia por e-mail, envio a análise para o endereço que você der, pela Sendbyte. Só se você também marcar a caixa das minhas notas, seu nome e e-mail entram na minha lista de e-mails do ICP finder na Sendbyte, que você pode deixar a partir de qualquer e-mail que eu enviar.
 - As conversas são marcadas pelo Calendly, que me repassa seu nome, e-mail e o que você escrever no agendamento.
 - Se você me mandar um e-mail, a conversa fica no meu Gmail.
 
@@ -52,7 +53,7 @@ A base legal é o meu legítimo interesse (art. 7º, IX) em oferecer um trabalho
 
 Uso assistentes de IA, hoje o Claude, da Anthropic, para ajudar a pesquisar, escrever e enviar parte desse trabalho, inclusive encontrar contatos comerciais e redigir e-mails. Eles tratam os dados acima para fazer esse trabalho por mim.
 
-O diagnóstico do questionário é escrito pelo Claude, pela API da Anthropic. A Anthropic apaga as respostas e o diagnóstico em até 30 dias, a menos que seus sistemas de segurança os sinalizem, e não treina seus modelos com eles.
+O diagnóstico do questionário e a análise do ICP finder são escritos pelo Claude, pela API da Anthropic. A Anthropic apaga as respostas e o que escreveu em até 30 dias, a menos que seus sistemas de segurança os sinalizem, e não treina seus modelos com eles.
 
 ### O que eu não faço
 
@@ -65,11 +66,11 @@ Não vendo dados pessoais, não faço anúncios e não compartilho seus dados co
 | Netlify | Hospedagem deste site |
 | PostHog | Estatísticas do site |
 | Whop | Checkout, pagamentos e acesso ao que você comprou |
-| Sendbyte | A lista de e-mails, os e-mails de entrega e o questionário |
+| Sendbyte | A lista de e-mails, os e-mails de entrega, o questionário e o ICP finder |
 | Google (Gmail) | Minha caixa de entrada |
 | Calendly | Agendamento de conversas |
 | Apollo, Firecrawl | Encontrar contatos comerciais públicos e anúncios de vagas |
-| Anthropic | Assistente de IA, e o diagnóstico do questionário |
+| Anthropic | Assistente de IA, o diagnóstico do questionário e a análise do ICP finder |
 
 ## Transferência internacional
 

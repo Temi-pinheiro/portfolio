@@ -10,7 +10,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "prompt:push": "netlify blobs:set intake prompt/system --input private/prognosis-prompt.md"
+    "prompt:push": "netlify blobs:set intake prompt/system --input private/prognosis-prompt.md",
+    "prompt:icp:push": "netlify blobs:set icp prompt/system --input private/icp-prompt.md"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "1.3.0",
