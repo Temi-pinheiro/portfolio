@@ -67,14 +67,32 @@ const CHAPTERS: Chapter[] = [
   },
   {
     year: '2026',
-    title: 'I’m building a social network, and shipping founders’ first products in four weeks.',
+    title: 'I’m building The Third Student and Bord.',
     body: [
-      'Kommunne is a social network I co-founded, and we’re still building it. I’m the lead product developer, working with a backend developer, a designer who owns the design, and my co-founder, Yinka. At Klaw, another studio I co-founded, I lead the builds, taking founders from a five-day scope sprint to a shipped product in four weeks. AI does a lot of the generating; the last ten percent is judgement.',
-      'In between, I build apps for the love of it: Bord, The Third Student and Holo’d.',
+      'Two apps have my own time now. [The Third Student](https://third-student.vercel.app/) is a spoken language class, where you build real sentences out loud. [Bord](https://mybord.vercel.app/) is one library for everything you save, from any app.',
+      'Everything else is on the side. Kommunne takes on client work as [Kommunne Tech](https://tech.kommunne.com), a team of six that designs and builds apps for any industry. Most of our experience is in fintech: core banking, lending and payments. I lead the engineering there, and I take on some client work of my own.',
+      'Kommunne started as a social network I co-founded with Yinka, and Klaw was a studio where I led founders’ first builds. Both are on hold for now. We may pick them up again later.',
     ],
-    detail: 'Kommunne · co-founder & CTO · Klaw · co-founder',
+    detail: 'On the side: Kommunne Tech · co-founder, engineering',
   },
 ];
+
+// Body copy can carry [label](https://…) links; everything else stays plain text.
+const withLinks = (text: string) =>
+  text.split(/(\[[^\]]+\]\([^)]+\))/).map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    return m ? (
+      <a
+        key={i}
+        href={m[2]}
+        className='underline decoration-underline underline-offset-4 transition-colors hover:text-muted'
+      >
+        {m[1]}
+      </a>
+    ) : (
+      part
+    );
+  });
 
 const eyebrow = 'font-mono text-[13px] tracking-[0.1em] text-muted uppercase';
 
@@ -149,7 +167,7 @@ export const About = () => (
                     key={paragraph.slice(0, 24)}
                     className='mt-5 max-w-[680px] text-[19px] leading-[1.65]'
                   >
-                    {paragraph}
+                    {withLinks(paragraph)}
                   </p>
                 ))}
                 <p className='mt-6 font-mono text-[13px] tracking-[0.03em] text-muted'>

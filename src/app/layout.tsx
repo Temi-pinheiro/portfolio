@@ -127,6 +127,12 @@ const siteJsonLd = {
         'A developer from Lagos, Nigeria. Co-founder and CTO at Kommunne, co-founder at Klaw, and AI systems and agents built for businesses.',
       worksFor: [
         { '@type': 'Organization', name: 'Kommunne', url: 'https://kommunne.com' },
+        {
+          '@type': 'Organization',
+          '@id': 'https://tech.kommunne.com/#org',
+          name: 'Kommunne Tech',
+          url: 'https://tech.kommunne.com',
+        },
         { '@type': 'Organization', name: 'Klaw', url: 'https://klaw.build' },
       ],
       email: `mailto:${EMAIL}`,

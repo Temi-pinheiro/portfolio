@@ -41,8 +41,8 @@ const CHAPTERS: Chapter[] = [
   },
   {
     year: '2026',
-    line: 'I’m building a social network, and shipping founders’ first products in four weeks.',
-    detail: 'Kommunne · co-founder & CTO · Klaw · co-founder',
+    line: 'I’m building The Third Student and Bord.',
+    detail: 'On the side: Kommunne Tech · co-founder, engineering',
   },
   {
     year: 'Now',
