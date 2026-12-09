@@ -281,6 +281,37 @@ export const About = () => (
         </Link>
       </FadeUp>
 
+      {/* A free tool, after the one ask so it doesn't compete with it. */}
+      <section className='mt-20 md:mt-28' aria-labelledby='free-tool'>
+        <FadeUp>
+          <h2 id='free-tool' className={eyebrow}>
+            Free to use
+          </h2>
+        </FadeUp>
+        <FadeUp className='mt-6'>
+          <Link
+            href='/icp'
+            className='group flex max-w-[680px] flex-col gap-3 rounded-[22px] border border-line p-5 transition-[border-color,translate] duration-500 ease-soft hover:-translate-y-1 hover:border-muted md:p-6'
+          >
+            <span className='font-display text-[clamp(26px,2.4vw,34px)] leading-[1.1]'>
+              The ICP finder
+            </span>
+            <span className='text-[16px] leading-[1.5] text-muted'>
+              If you sell a service and aren’t sure who to sell it to: ten
+              questions about your work, then who your ideal clients are,
+              where to find them and what to say first.
+            </span>
+            <span className='mt-1 flex items-center gap-2 font-mono text-[13px] tracking-[0.03em]'>
+              Find your ideal clients
+              <ArrowRight
+                size={16}
+                className='transition-transform duration-500 ease-soft group-hover:translate-x-1'
+              />
+            </span>
+          </Link>
+        </FadeUp>
+      </section>
+
       {/* Where else to find me, after the one ask rather than before it. */}
       <section className='mt-20 md:mt-28' aria-labelledby='elsewhere'>
         <FadeUp>
