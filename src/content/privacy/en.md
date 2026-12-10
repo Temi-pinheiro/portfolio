@@ -29,6 +29,7 @@ Whop runs the checkout and takes the payment, under its own privacy policy. It s
 
 - The intake on the Mariposa page asks for your name, your business and its website, and how the business works: its tools, its problems, and what you’d like handled. Anthropic’s Claude reads your answers to write the prognosis you see, and your answers and the prognosis go to my inbox through Sendbyte. If you leave your email afterwards, it goes to my inbox too, and I use it to reply. I keep a count of prognoses per visitor per day, against a scrambled form of your IP address, to stop abuse.
 - The ICP finder at /icp asks for your name, your business or brand and its website, and about your work: what you sell, what you’re best at, your clients, your prices and where you’re based. Claude reads your answers to write the read you see, and your answers and the read go to my inbox through Sendbyte. It keeps the same kind of daily count, against a scrambled form of your IP address. If you ask for a copy by email, I send the read to the address you give, through Sendbyte. Only if you also tick the box for my notes do your name and email go on my ICP finder mailing list on Sendbyte, which you can leave from any email I send.
+- While you fill in the intake or the ICP finder, your answers (and the prognosis or read, once it’s written) are saved in your browser, on your device, so you can close the page and pick up where you left off. They don’t reach me this way. They’re deleted once 5 days pass without you opening the form, and you can delete them sooner by clearing this site’s data in your browser.
 - Calls are booked through Calendly, which passes me your name, email and whatever you write in the booking.
 - If you email me, the conversation stays in my Gmail.
 
@@ -81,6 +82,7 @@ I’m based in Nigeria, and most of these services are in the United States, so 
 - **Analytics:** as long as PostHog’s plan keeps it: currently a year for events and a month for recordings.
 - **Email list:** until you unsubscribe. After that, only your address, marked as unsubscribed, so you’re never added again by mistake.
 - **Purchases:** as long as tax and accounting law requires, usually six years.
+- **Form answers saved in your browser:** 5 days after you last open the form.
 - **Forms and emails:** while they’re useful for the work, and no more than two years after our last exchange unless we’re working together.
 - **Outreach with no reply:** deleted within 12 months of my last message. The do-not-contact list is kept for as long as I send outreach.
 

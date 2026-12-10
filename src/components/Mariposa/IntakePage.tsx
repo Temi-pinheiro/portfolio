@@ -8,7 +8,7 @@ import { IntakeFrame, closeButton, focusFirstField, quietButton, useIntake } fro
 
 // The intake on a page of its own, so it can be sent as a link
 // (temipinheiro.com/mariposa/intake). Same questions, prognosis and saved
-// answers as the dialog on /mariposa: both read the same sessionStorage, so
+// answers as the dialog on /mariposa: both read the same localStorage, so
 // moving between them loses nothing.
 
 const PageTitle = ({ className, children }: { className: string; children: ReactNode }) => (
