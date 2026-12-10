@@ -3,12 +3,14 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { track } from '~~/lib/analytics';
 import { EMPTY_ANSWERS, answersAsText, type Answers } from '~~/lib/intake';
+import { loadProgress, saveProgress } from '~~/lib/savedProgress';
 import { EMAIL as INBOX } from '~~/lib/site';
 
 // The intake's state. It lives on the page, not in the dialog, so closing the
 // dialog loses nothing, and a stream that's running keeps running. Answers and
-// a finished prognosis are kept in sessionStorage, so a reload picks up where
-// the visitor was.
+// a finished prognosis are kept in localStorage (lib/savedProgress), so a
+// reload, a closed tab or a return a few days later picks up where the
+// visitor was.
 
 export type Phase = 'questions' | 'thinking' | 'result' | 'failed';
 // busy: today's cap is reached. unavailable/failed: no prognosis, and the
@@ -30,20 +32,8 @@ type Saved = {
   emailStatus: EmailStatus;
 };
 
-const read = (): Partial<Saved> | null => {
-  try {
-    const raw = sessionStorage.getItem(STORAGE_KEY);
-    return raw ? (JSON.parse(raw) as Partial<Saved>) : null;
-  } catch {
-    return null;
-  }
-};
-
-const write = (saved: Saved) => {
-  try {
-    sessionStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
-  } catch {}
-};
+const read = () => loadProgress<Saved>(STORAGE_KEY);
+const write = (saved: Saved) => saveProgress(STORAGE_KEY, saved);
 
 // If the prognosis can't be written, the answers still reach me: an email
 // with everything they told me already in it.

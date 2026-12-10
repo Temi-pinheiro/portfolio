@@ -29,6 +29,7 @@ Whop gestiona el pago, bajo su propio aviso de privacidad. Me comparte tu nombre
 
 - El cuestionario de la página Mariposa pide tu nombre, tu empresa y su sitio web, y cómo funciona la empresa: sus herramientas, sus problemas y lo que te gustaría delegar. Claude, de Anthropic, lee tus respuestas para escribir el diagnóstico que ves, y las respuestas y el diagnóstico llegan a mi bandeja de entrada a través de Sendbyte. Si dejas tu correo después, también llega a mi bandeja de entrada, y lo uso para responderte. Guardo un recuento de diagnósticos por visitante y por día, vinculado a una forma codificada de tu dirección IP, para evitar abusos.
 - El ICP finder, en /icp, pide tu nombre, tu empresa o marca y su sitio web, y pregunta por tu trabajo: lo que vendes, en qué eres mejor, tus clientes, tus precios y dónde vives. Claude lee tus respuestas para escribir el análisis que ves, y las respuestas y el análisis llegan a mi bandeja de entrada a través de Sendbyte. Guarda el mismo tipo de recuento diario, vinculado a una forma codificada de tu dirección IP. Si pides una copia por correo, envío el análisis a la dirección que indiques, a través de Sendbyte. Solo si además marcas la casilla de mis notas, tu nombre y tu correo entran en mi lista de correo del ICP finder en Sendbyte, que puedes dejar desde cualquier correo que te envíe.
+- Mientras completas el cuestionario o el ICP finder, tus respuestas (y el diagnóstico o el análisis, una vez escritos) se guardan en tu navegador, en tu dispositivo, para que puedas cerrar la página y seguir donde lo dejaste. Por esta vía no me llegan. Se borran cuando pasan 5 días sin que abras el formulario, y puedes borrarlas antes limpiando los datos de este sitio en tu navegador.
 - Las llamadas se agendan con Calendly, que me comparte tu nombre, tu correo y lo que escribas al agendar.
 - Si me escribes un correo, la conversación queda en mi Gmail.
 
@@ -83,6 +84,7 @@ Vivo en Nigeria, y la mayoría de estos servicios está en Estados Unidos, así 
 - **Estadísticas:** lo que conserve el plan de PostHog: hoy, un año para eventos y un mes para grabaciones.
 - **Lista de correo:** hasta que te des de baja. Después, solo tu dirección, marcada como dada de baja, para que nunca se vuelva a agregar por error.
 - **Compras:** lo que exija la ley fiscal y contable, en general seis años.
+- **Respuestas guardadas en tu navegador:** 5 días después de la última vez que abras el formulario.
 - **Formularios y correos:** mientras sirvan para el trabajo, y como máximo dos años después de nuestro último intercambio, salvo que estemos trabajando juntos.
 - **Contactos sin respuesta:** se borran a más tardar 12 meses después de mi último mensaje. La lista de “no contactar” se conserva mientras yo haga prospección.
 

@@ -3,10 +3,12 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { track } from '~~/lib/analytics';
 import { EMPTY_ICP, type IcpAnswers } from '~~/lib/icp';
+import { loadProgress, saveProgress } from '~~/lib/savedProgress';
 
 // The ICP finder's state, on the same lines as the Mariposa intake's
 // (Mariposa/Intake/useIntake): answers and a finished read are kept in
-// sessionStorage, so a reload picks up where the visitor was. The read can
+// localStorage (lib/savedProgress), so a reload, a closed tab or a return a
+// few days later picks up where the visitor was. The read can
 // be copied, or emailed to the visitor (netlify/functions/icp-email.mts) with
 // the token the function signed it with.
 
@@ -30,20 +32,8 @@ type Saved = {
   joined: boolean;
 };
 
-const load = (): Partial<Saved> | null => {
-  try {
-    const raw = sessionStorage.getItem(STORAGE_KEY);
-    return raw ? (JSON.parse(raw) as Partial<Saved>) : null;
-  } catch {
-    return null;
-  }
-};
-
-const save = (saved: Saved) => {
-  try {
-    sessionStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
-  } catch {}
-};
+const load = () => loadProgress<Saved>(STORAGE_KEY);
+const save = (saved: Saved) => saveProgress(STORAGE_KEY, saved);
 
 export const useIcp = () => {
   const [step, setStep] = useState(0);

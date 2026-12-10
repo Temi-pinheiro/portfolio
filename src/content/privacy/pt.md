@@ -29,6 +29,7 @@ A Whop cuida do checkout e do pagamento, sob a política de privacidade dela. El
 
 - O questionário da página Mariposa pede seu nome, sua empresa e o site dela, e como a empresa funciona: as ferramentas, os problemas e o que você gostaria de delegar. O Claude, da Anthropic, lê suas respostas para escrever o diagnóstico que você vê, e as respostas e o diagnóstico vão para a minha caixa de entrada pela Sendbyte. Se você deixar seu e-mail depois, ele também vai para a minha caixa de entrada, e eu o uso para responder. Guardo uma contagem de diagnósticos por visitante por dia, ligada a uma forma embaralhada do seu endereço IP, para evitar abusos.
 - O ICP finder, em /icp, pede seu nome, sua empresa ou marca e o site dela, e fala do seu trabalho: o que você vende, no que você é melhor, seus clientes, seus preços e onde você mora. O Claude lê suas respostas para escrever a análise que você vê, e as respostas e a análise vão para a minha caixa de entrada pela Sendbyte. Ele guarda o mesmo tipo de contagem diária, ligada a uma forma embaralhada do seu endereço IP. Se você pedir uma cópia por e-mail, envio a análise para o endereço que você der, pela Sendbyte. Só se você também marcar a caixa das minhas notas, seu nome e e-mail entram na minha lista de e-mails do ICP finder na Sendbyte, que você pode deixar a partir de qualquer e-mail que eu enviar.
+- Enquanto você preenche o questionário ou o ICP finder, suas respostas (e o diagnóstico ou a análise, depois de escritos) ficam salvos no seu navegador, no seu dispositivo, para você poder fechar a página e continuar de onde parou. Por esse caminho, eles não chegam até mim. Eles são apagados depois de 5 dias sem você abrir o formulário, e você pode apagá-los antes limpando os dados deste site no seu navegador.
 - As conversas são marcadas pelo Calendly, que me repassa seu nome, e-mail e o que você escrever no agendamento.
 - Se você me mandar um e-mail, a conversa fica no meu Gmail.
 
@@ -81,6 +82,7 @@ Moro na Nigéria, e a maior parte desses serviços fica nos Estados Unidos, ent�
 - **Estatísticas:** pelo tempo que o plano do PostHog guarda: hoje, um ano para eventos e um mês para gravações.
 - **Lista de e-mails:** até você sair. Depois disso, só o seu endereço, marcado como descadastrado, para que nunca seja incluído de novo por engano.
 - **Compras:** pelo tempo que a lei fiscal e contábil exigir, em geral seis anos.
+- **Respostas salvas no seu navegador:** 5 dias depois da última vez que você abrir o formulário.
 - **Formulários e e-mails:** enquanto forem úteis para o trabalho, e no máximo dois anos depois da nossa última conversa, a não ser que estejamos trabalhando juntos.
 - **Contatos sem resposta:** apagados até 12 meses depois da minha última mensagem. A lista de “não contatar” fica guardada enquanto eu fizer prospecção.
 
