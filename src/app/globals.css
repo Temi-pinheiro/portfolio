@@ -383,6 +383,22 @@ body {
   height: auto;
   border-radius: 14px;
 }
+.article-body figure {
+  margin-top: 2.25em;
+}
+.article-body figure img {
+  width: 100%;
+  border: 1px solid var(--line);
+}
+.article-body figcaption {
+  margin-top: 0.85em;
+  font-size: 0.85em;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.article-body figure + * {
+  margin-top: 2.25em;
+}
 .article-body hr {
   border: 0;
   border-top: 1px solid var(--line);

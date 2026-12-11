@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { PageTransition } from '~~/components/PageTransition';
 import { ProjectGrid } from '~~/components/ProjectGrid';
 import { SiteHeader } from '~~/components/SiteHeader';
+import { getArticles } from '~~/lib/articles';
 
 const description =
   'Things Temitope Pinheiro made and shared: Holo’d, Bord, The Third Student and the site before this one.';
@@ -36,7 +37,7 @@ export default function ProjectsPage() {
               Things I made for myself and decided to share with the world.
             </p>
           </section>
-          <ProjectGrid />
+          <ProjectGrid articleSlugs={getArticles().map((a) => a.slug)} />
         </main>
       </PageTransition>
     </>

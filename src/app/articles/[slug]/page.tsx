@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import Markdown from 'react-markdown';
+import Markdown, { type Components } from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { PageTransition } from '~~/components/PageTransition';
 import { SiteHeader } from '~~/components/SiteHeader';
@@ -15,6 +15,25 @@ import {
 import { SITE_URL } from '~~/lib/site';
 
 type Params = { slug: string };
+
+// An image alone on its line becomes a figure, and its Markdown title becomes
+// the caption underneath: ![What it shows](/articles/x/shot.jpg "The caption").
+const markdownComponents: Components = {
+  p({ node, children }) {
+    const only = node?.children.length === 1 ? node.children[0] : undefined;
+    if (only?.type === 'element' && only.tagName === 'img') {
+      const { src, alt, title } = only.properties;
+      return (
+        <figure>
+          {/* eslint-disable-next-line @next/next/no-img-element -- Markdown images have no known size */}
+          <img src={String(src)} alt={String(alt ?? '')} loading='lazy' />
+          {title && <figcaption>{String(title)}</figcaption>}
+        </figure>
+      );
+    }
+    return <p>{children}</p>;
+  },
+};
 
 // Every article is prerendered; an unknown slug is a 404, not a server render.
 export const dynamicParams = false;
@@ -131,7 +150,9 @@ export default async function ArticlePage({
                 article.format === 'interview' ? ' article-interview' : ''
               }`}
             >
-              <Markdown remarkPlugins={[remarkGfm]}>{article.content}</Markdown>
+              <Markdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
+                {article.content}
+              </Markdown>
             </div>
             {article.links.length > 0 && (
               <aside className='mt-16 border-t border-line pt-6'>

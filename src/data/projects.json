@@ -1,6 +1,15 @@
 {
   "projects": [
     {
+      "title": "Konnivo",
+      "meta": "Web · live",
+      "details": "A curated guide to the businesses worth knowing in Lagos and Abuja. I worked with its founder on what it should be and how it could make money, then designed and built the site and the admin she runs it from.",
+      "stack": ["Next.js", "Tailwind CSS", "Sanity", "Supabase", "PostHog"],
+      "projectLink": "https://www.konnivo.world",
+      "imageUrl": "/projects/konnivo.jpg",
+      "article": "building-konnivo"
+    },
+    {
       "title": "Kommunne Tech",
       "meta": "Web · live",
       "details": "The website for Kommunne Tech, the product design and engineering team I co-founded. One page with our work, our disciplines and an enquiry form that emails us straight away.",
