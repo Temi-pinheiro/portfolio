@@ -1,14 +1,19 @@
 'use client';
 
 import Image from 'next/image';
+import Link from 'next/link';
 import { useState } from 'react';
 import data from '~~/data/projects.json';
 import { ArrowUpRight } from '../icons';
 
 // Hovering or focusing a project fades the others back, the same focus move
 // the landing story makes.
+//
+// A project with an `article` (a slug in src/content) gets a "Read the
+// article" link under its card, once that article is published. The page
+// passes the slugs that exist, so a draft never shows the link in production.
 
-export const ProjectGrid = () => {
+export const ProjectGrid = ({ articleSlugs }: { articleSlugs: string[] }) => {
   const [hover, setHover] = useState<number | null>(null);
 
   return (
@@ -64,6 +69,19 @@ export const ProjectGrid = () => {
                   {project.stack.join(' · ')}
                 </p>
               </a>
+              {project.article && articleSlugs.includes(project.article) && (
+                <Link
+                  href={`/articles/${project.article}`}
+                  onMouseEnter={() => setHover(i)}
+                  onMouseLeave={() => setHover(null)}
+                  onFocus={() => setHover(i)}
+                  onBlur={() => setHover(null)}
+                  className='mt-5 inline-flex items-center gap-2 font-mono text-[13px] tracking-[0.04em] underline decoration-accent decoration-1 underline-offset-4 transition-colors hover:text-accent-text'
+                >
+                  Read the article
+                  <span aria-hidden>→</span>
+                </Link>
+              )}
             </div>
           </li>
         );

@@ -7,8 +7,9 @@ import Link from 'next/link';
 import { type MouseEvent, useEffect, useRef } from 'react';
 import { track } from '~~/lib/analytics';
 import { isPaymentId, QUIET_EDGE } from '~~/lib/quietEdge';
-import { ArrowRight, Plus } from '../icons';
+import { ArrowRight } from '../icons';
 import { ModalContent, ModalHeader } from '../Mariposa/Modal';
+import { AccordionItem } from '../motion/Accordion';
 import { FadeUp, Stagger, StaggerItem, WordReveal } from '../motion/Reveal';
 import { ListForm } from './ListForm';
 import { PurchaseBody, STORED_PAYMENT, usePurchase } from './Purchase';
@@ -264,9 +265,8 @@ export const QuietEdge = () => {
           ))}
         </Stagger>
 
-        {/* The questions people search for, answered from the guide. Native
-            <details>, so every answer is in the HTML and opens without
-            script. */}
+        {/* The questions people search for, answered from the guide. Every
+            answer is in the HTML, closed or open (AccordionItem). */}
         <section
           className='pt-24 md:pt-[clamp(96px,10vw,160px)]'
           aria-labelledby='questions'
@@ -287,16 +287,7 @@ export const QuietEdge = () => {
           <Stagger as='div' className='mt-12 border-b border-line md:mt-16'>
             {QUESTIONS.map((item) => (
               <StaggerItem as='div' key={item.question}>
-                <details className='group border-t border-line'>
-                  <summary className='flex cursor-pointer list-none items-center justify-between gap-6 py-7 md:py-9 [&::-webkit-details-marker]:hidden'>
-                    <h3 className='font-display text-[clamp(22px,2vw,30px)] leading-[1.25]'>
-                      {item.question}
-                    </h3>
-                    <Plus
-                      size={22}
-                      className='shrink-0 text-muted transition-transform duration-300 ease-soft group-open:rotate-45'
-                    />
-                  </summary>
+                <AccordionItem question={item.question}>
                   <div className='pb-9 md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] md:gap-[clamp(24px,3vw,56px)]'>
                     <p className='font-mono text-[13px] leading-[1.8] tracking-[0.08em] text-muted uppercase md:pt-1.5'>
                       {item.chapters.map((n) => (
@@ -309,7 +300,7 @@ export const QuietEdge = () => {
                       {item.answer}
                     </p>
                   </div>
-                </details>
+                </AccordionItem>
               </StaggerItem>
             ))}
           </Stagger>
