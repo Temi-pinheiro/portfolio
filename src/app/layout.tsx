@@ -135,6 +135,11 @@ const siteJsonLd = {
         },
         { '@type': 'Organization', name: 'Klaw', url: 'https://klaw.build' },
       ],
+      memberOf: {
+        '@type': 'ProgramMembership',
+        programName: 'Whop Partners',
+        hostingOrganization: { '@type': 'Organization', name: 'Whop', url: 'https://whop.com' },
+      },
       email: `mailto:${EMAIL}`,
       sameAs: SOCIALS.map((s) => s.href),
     },
