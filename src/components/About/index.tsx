@@ -71,6 +71,7 @@ const CHAPTERS: Chapter[] = [
     body: [
       'Two apps have my own time now. [The Third Student](https://third-student.vercel.app/) is a spoken language class, where you build real sentences out loud. [Bord](https://mybord.vercel.app/) is one library for everything you save, from any app.',
       'Everything else is on the side. Kommunne takes on client work as [Kommunne Tech](https://tech.kommunne.com), a team of six that designs and builds apps for any industry. Most of our experience is in fintech: core banking, lending and payments. I lead the engineering there, and I take on some client work of my own.',
+      'I’m also a Whop Partner. I sell my own guide and audits on [Whop](https://whop.com/temipinheiro/), and I can help businesses that sell online get set up there.',
       'Kommunne started as a social network I co-founded with Yinka, and Klaw was a studio where I led founders’ first builds. Both are on hold for now. We may pick them up again later.',
     ],
     detail: 'On the side: Kommunne Tech · co-founder, engineering',
