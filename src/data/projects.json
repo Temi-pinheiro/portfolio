@@ -1,6 +1,14 @@
 {
   "projects": [
     {
+      "title": "Chronicle",
+      "meta": "Web · live",
+      "details": "World history told as short, true stories you can read or listen to, with each word lighting up as the narrator says it. A new deep dive every week, sources on every story, in six languages.",
+      "stack": ["Next.js", "Tailwind CSS", "ElevenLabs", "SQLite"],
+      "projectLink": "https://chronicle-lovat-gamma.vercel.app",
+      "imageUrl": "/projects/chronicle.jpg"
+    },
+    {
       "title": "Konnivo",
       "meta": "Web · live",
       "details": "A curated guide to the businesses worth knowing in Lagos and Abuja. I worked with its founder on what it should be and how it could make money, then designed and built the site and the admin she runs it from.",
