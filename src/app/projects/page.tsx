@@ -5,7 +5,7 @@ import { SiteHeader } from '~~/components/SiteHeader';
 import { getArticles } from '~~/lib/articles';
 
 const description =
-  'Things Temitope Pinheiro made and shared: Holo’d, Bord, The Third Student and the site before this one.';
+  'Things Temitope Pinheiro made and shared: Chronicle, Holo’d, Bord, The Third Student and the site before this one.';
 
 export const metadata: Metadata = {
   title: 'Projects',
