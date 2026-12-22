@@ -43,9 +43,9 @@
     },
     {
       "title": "The Third Student",
-      "meta": "iPhone · beta",
-      "details": "A spoken language class. The teacher hands you the language in small pieces and you build real sentences out loud. Spanish, French and Indonesian so far.",
-      "stack": ["React Native", "Expo", "ElevenLabs", "speech recognition"],
+      "meta": "Web and iPhone · beta",
+      "details": "A spoken language class in nine languages, in your browser and on iPhone. The teacher hands you the language in small pieces and you build real sentences out loud.",
+      "stack": ["React Native", "Expo", "React", "ElevenLabs", "speech recognition"],
       "projectLink": "https://third-student.vercel.app/",
       "imageUrl": "/projects/third-student.jpg"
     },
