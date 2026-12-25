@@ -20,7 +20,7 @@
     {
       "title": "Kommunne Tech",
       "meta": "Web · live",
-      "details": "The website for Kommunne Tech, the product design and engineering team I co-founded. One page with our work, our disciplines and an enquiry form that emails us straight away.",
+      "details": "The website for Kommunne Tech, the fintech product design and engineering team I co-founded. One page with our work, our disciplines and an enquiry form that emails us straight away.",
       "stack": ["Next.js", "Tailwind CSS", "Motion", "Lenis", "Resend"],
       "projectLink": "https://tech.kommunne.com",
       "imageUrl": "/projects/kommunne-tech.jpg"
